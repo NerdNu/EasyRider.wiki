@@ -44,5 +44,3 @@ Attributes such as speed, health (hearts) and jump strength are linearly
 interpolated according to the level, from 1 to the maximum level, and
 quantised to the value corresponding to `L(E)`, recalling that `L(E)` is always
 rounded down to an integer.
-
-[[https://github.com/NerdNu/EasyRider/blob/master/wiki/images/speed.png|alt=Speed]]
