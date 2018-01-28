@@ -39,7 +39,7 @@ Training effort, time per level and total training time for Speed:
 Training effort steps and total training for Jump:
 
 |Level|Jump Step|Effort|Total Effort|
-|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|
 |1|2.19|0|0|
 |2|2.38|460|460|
 |3|2.58|566|1,025|
