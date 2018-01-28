@@ -2,7 +2,7 @@
 Training effort, time per level and total training time for Speed:
 
 |Level|Step Effort|Speed|Step Time|Total Effort|Total Time|
-|:---::---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |1|0|7.50|00:00:00|0|00:00:00|
 |2|478|7.76|00:01:02|478|00:01:02|
 |3|592|8.02|00:01:14|1,071|00:02:16|
