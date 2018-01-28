@@ -63,7 +63,7 @@ Training effort steps and total training for Jump:
 
 ----
 ## Health
-Training effort steps and total training for Health:
+Training effort steps and total training for Health (effort expressed in gold nuggets):
 
 |Level|Health|Step Effort|Total Effort|
 |:---:|:---:|:---:|:---:|
