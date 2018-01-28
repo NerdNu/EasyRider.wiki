@@ -1,5 +1,5 @@
 
-The file `[gorilla/easyrider.clj](https://github.com/NerdNu/EasyRider/blob/master/gorilla/easyrider.clj)` is a [Gorilla REPL](http://gorilla-repl.org/)
+The file [gorilla/easyrider.clj](https://github.com/NerdNu/EasyRider/blob/master/gorilla/easyrider.clj) is a [Gorilla REPL](http://gorilla-repl.org/)
 worksheet that plots training effort versus attained abilities for EasyRider.
 
 You can edit configuration settings in that code and visualise the effect in 
