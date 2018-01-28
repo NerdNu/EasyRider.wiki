@@ -1,4 +1,4 @@
-
+## Speed
 Training effort, time per level and total training time for Speed:
 
 |Level|Step Effort|Speed|Step Time|Total Effort|Total Time|
