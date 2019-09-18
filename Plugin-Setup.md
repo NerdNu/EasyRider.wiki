@@ -29,6 +29,7 @@ Permissions
  * `easyrider.admin` - Permission to administer the plugin (run `/easyrider reload`).
  * `easyrider.debug` - Players with this permission receive debug messages.
  * `easyrider.setlevel` - Permission to use `/horse-set-level`.
+ * `easyrider.setname` - Permission to use `/horse-set-name`.
  * `easyrider.swap` - Permission to use `/horse-swap`.
  * `easyrider.tp` - Permission to use `/horse-tp`.
  * `easyrider.tphere` - Permission to use `/horse-tphere`.
