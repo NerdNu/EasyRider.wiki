@@ -11,6 +11,7 @@ Configuration
 | `database.implementation` | The database implementation type to choose. Currently only "yaml" is supported. |
 | `eject-on-logoff` | If true, eject the rider from the horse when he logs off. |
 | `allow-pvp` | If true, allow players to harm owned horses that are being ridden by a player. |
+| `look-angle-workaround` | If true, `/hgps` does not set the player's look angles when the player is riding a vehicle, to work around a Mojang vanilla client bug described in the discussion of [SPIGOT-5891](https://hub.spigotmc.org/jira/browse/SPIGOT-5891) and demonstrated by the [PassengerBug plugin](https://github.com/nicegamer7/PassengerBug/) attached as demonstration of [SPIGOT-6187](https://hub.spigotmc.org/jira/browse/SPIGOT-6187). |
 | `speed-limit` | The ratio of distance travelled in one tick to the current speed of a horse for its level. Used mainly as a sanity check on computed distance in movement events. But it also controls a message to players if they attempt to piston a horse way above maximum speed. |
 | `dehydration-distance` | Distance a horse can travel horizontally before it is fully dehydrated. |
 | `bucket-hydration` | Amount of hydration from one water bucket; 1.0 is full hydration. |
